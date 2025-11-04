@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides tools to interact with Roam Research API, enabling Claude Desktop to read from and write to your Roam Research graph.
 
+<a href="https://glama.ai/mcp/servers/@mickm3n/roam-research-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@mickm3n/roam-research-mcp/badge" alt="Roam Research Server MCP server" />
+</a>
+
 ## Features
 
 - **Get Page Content**: Retrieve content from any page with nested child blocks in markdown format
